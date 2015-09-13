@@ -1,5 +1,5 @@
 The following extensions are available for use 
 
-## [[org.gramar.base]org.gramar.base]
+## Extension org.gramar.base
 
-The core set of Gramar tags and XPath functions
+The [[org.gramar.base]org.gramar.base] extension provides the core set of Gramar tags and XPath functions
