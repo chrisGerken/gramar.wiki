@@ -19,3 +19,8 @@ The org.gramar.base extension provides the following production markup tags
 * dump
 
 ## XPath functions
+
+* camelCase
+* cardinality
+* className
+		
