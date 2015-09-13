@@ -1,13 +1,5 @@
 The core set of Gramar production tags and XPath functions.
 
-## Usage
-
-Place a `taglib` element within `<taglibs>` element in the **gramar.config** file in the root of your gramar:
-
-    <taglibs>
-        <taglib  prefix="c" extension="org.gramar.base" />
-    </taglibs>
-
 ## Tags
 
 The org.gramar.base extension provides the following production markup tags
@@ -19,3 +11,15 @@ The org.gramar.base extension provides the following production markup tags
 * dump
 
 ## XPath functions
+
+* fn1
+* fn2
+
+
+## Usage
+
+Place a `taglib` element within `<taglibs>` element in the **gramar.config** file in the root of your gramar:
+
+    <taglibs>
+        <taglib  prefix="c" extension="org.gramar.base" />
+    </taglibs>
