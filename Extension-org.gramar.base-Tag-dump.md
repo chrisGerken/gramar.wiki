@@ -1,7 +1,10 @@
 
 ## dump Tag
 
-The dump tag 
+The dump tag Writes a string representation of the specified node and its children.
+
+
+* node **select** - **(required)** The node whose string representation is to be written. 
 
 ## Usage and examples
 

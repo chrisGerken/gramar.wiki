@@ -1,7 +1,10 @@
 
 ## get Tag
 
-The get tag 
+The get tag Resolves to the string representation of the value of an XPath expression
+
+
+* string **select** - **(required)** An XPath expression 
 
 ## Usage and examples
 

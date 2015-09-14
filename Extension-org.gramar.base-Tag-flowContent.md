@@ -1,7 +1,10 @@
 
 ## flowContent Tag
 
-The flowContent tag 
+The flowContent tag scopes the actual content to be flowed.  The width attribute specifies the maximum length of each line of flowed text.  The template content before the flowContent tag but after the containing flow tag is the prefix to be prepended to each flowed line of text.
+
+
+* number **width** - **(required)** The maximum length, in characters, of each output line of flowed text.. 
 
 ## Usage and examples
 

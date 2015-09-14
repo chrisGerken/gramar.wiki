@@ -1,7 +1,11 @@
 
 ## if Tag
 
-The if tag 
+The if tag Evaluates an XPath expression and processes the tag content if the value is true.
+
+
+* string **test** - **(required)** An XPath expression to be resolved as a boolean value.  The contents of the if tag are processed only if the value is true. 
+* string **var** -  A variable name to be associated with the result of the XPath expression.  Useful for "If a node exists then process it" behavior. 
 
 ## Usage and examples
 

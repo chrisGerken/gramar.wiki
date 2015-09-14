@@ -1,7 +1,9 @@
 
 ## otherwise Tag
 
-The otherwise tag 
+The otherwise tag provides a "last-resort" case for a containing choose tag.  If no when tags in that choose tag test true, the contents of the otherwise tag become the processing result of the choose tag.
+
+
 
 ## Usage and examples
 

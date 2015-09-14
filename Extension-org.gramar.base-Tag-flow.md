@@ -1,7 +1,9 @@
 
 ## flow Tag
 
-The flow tag 
+The flow tag Allows for the text flow of the tag's content across several lines of output where each line must have a constant prefix, such as with a Javadoc comment.
+
+
 
 ## Usage and examples
 
