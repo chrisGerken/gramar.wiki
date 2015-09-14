@@ -4,8 +4,8 @@
 The setVariable tag Sets a context variable to the resolved value of an XPath expression.
 
 
-* node ** select ** - ** (required) ** An XPath expression 
-* node ** var ** - ** (required) ** The name of a context variable to be associated with the resolved value of the XPath expression. 
+* node **select** - **(required)** An XPath expression 
+* node **var** - **(required)** The name of a context variable to be associated with the resolved value of the XPath expression. 
 
 ## Usage and examples
 

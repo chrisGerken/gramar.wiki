@@ -6,7 +6,7 @@ The RemoveElemet tag adds a node from the model.
 All of the node's children will be removed as well.
 
 
-* node ** select ** - ** (required) ** An XPath expression resolving to a single node to be removed. 
+* node **select** - **(required)** An XPath expression resolving to a single node to be removed. 
 
 ## Usage and examples
 

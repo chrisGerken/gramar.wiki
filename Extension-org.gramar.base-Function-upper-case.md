@@ -1,10 +1,10 @@
 
-## upper-case Function
+## upper-case() Function
 
-The upper-case function returns the given string value with every character appropriately upper-cased
+The upper-case() function returns the given string value with every character appropriately upper-cased
 
 
-* string ** term ** - ** (required) ** a string value 
+* string **term** - **(required)** a string value 
 
 ## Usage and examples
 

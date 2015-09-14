@@ -1,10 +1,10 @@
 
-## packageName Function
+## packageName() Function
 
-The packageName function returns the package name from a given fully-qualified Java class name
+The packageName() function returns the package name from a given fully-qualified Java class name
 
 
-* string ** fqn ** - ** (required) ** a fully-qualified name of a Java class 
+* string **fqn** - **(required)** a fully-qualified name of a Java class 
 
 ## Usage and examples
 

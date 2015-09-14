@@ -1,7 +1,7 @@
 
-## cardinality Function
+## cardinality() Function
 
-The cardinality function returns a boolean value depending on whether the cardinality of the collection of nodes is present in the cards string
+The cardinality() function returns a boolean value depending on whether the cardinality of the collection of nodes is present in the cards string
 
 If the collection of nodes is empty and the cards argument contains "0" return true.
 
@@ -12,8 +12,8 @@ If the collection of nodes contains more than one node and the cards argument co
 Otherwise, return false.
 
 
-* nodes ** expression ** - ** (required) ** an XPath expression that resolves to some number, possibly zero, of nodes 
-* string ** cards ** - ** (required) ** a string value containing one or more of "0", "1" and "M" 
+* nodes **expression** - **(required)** an XPath expression that resolves to some number, possibly zero, of nodes 
+* string **cards** - **(required)** a string value containing one or more of "0", "1" and "M" 
 
 ## Usage and examples
 

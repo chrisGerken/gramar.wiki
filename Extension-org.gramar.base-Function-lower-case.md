@@ -1,10 +1,10 @@
 
-## lower-case Function
+## lower-case() Function
 
-The lower-case function returns the given string value with every character appropriately lower-cased
+The lower-case() function returns the given string value with every character appropriately lower-cased
 
 
-* string ** term ** - ** (required) ** a string value 
+* string **term** - **(required)** a string value 
 
 ## Usage and examples
 
