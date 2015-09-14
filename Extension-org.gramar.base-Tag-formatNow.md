@@ -4,7 +4,7 @@
 The formatNow tag writes the current time using the format specified.
 
 
-* string ** pattern ** - ** (required) ** The format of the date to be written.  See SimpleDateFormat for more specifics. 
+* string **pattern** - **(required)** The format of the date to be written.  See SimpleDateFormat for more specifics. 
 
 ## Usage and examples
 

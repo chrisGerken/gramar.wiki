@@ -4,9 +4,9 @@
 The addElement tag adds a new child node with a given name to a given node in the model.
 
 
-* node ** select ** - ** (required) ** An XPath expression resolving to the node to which a new child node is to be added 
-* string ** name ** - ** (required) ** The element name of the new child node 
-* string ** var ** -  The context variable name to be associated with the new child node 
+* node **select** - **(required)** An XPath expression resolving to the node to which a new child node is to be added 
+* string **name** - **(required)** The element name of the new child node 
+* string **var** -  The context variable name to be associated with the new child node 
 
 ## Usage and examples
 

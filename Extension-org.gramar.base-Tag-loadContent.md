@@ -4,7 +4,7 @@
 The loadContent tag parses the content of the tag into a secondary DOM.
 
 
-* string ** var ** - ** (required) ** The name of the context variable to be associated with the document (not the root node) of the parsed DOM. 
+* string **var** - **(required)** The name of the context variable to be associated with the document (not the root node) of the parsed DOM. 
 
 ## Usage and examples
 

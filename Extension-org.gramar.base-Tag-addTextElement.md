@@ -6,8 +6,8 @@ The addTextElement tag adds a new child text node with a given name to a given n
 The content of the addTextElement tag becomes the text content of the new text node.
 
 
-* node ** select ** - ** (required) ** An XPath expression resolving to the node to which a new child text node is to be added 
-* string ** name ** - ** (required) ** The element name of the new child text node 
+* node **select** - **(required)** An XPath expression resolving to the node to which a new child text node is to be added 
+* string **name** - **(required)** The element name of the new child text node 
 
 ## Usage and examples
 

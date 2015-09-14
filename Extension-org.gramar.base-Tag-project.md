@@ -4,7 +4,7 @@
 The project tag creates a new project with the given name if that project does not already exist.
 
 
-* node ** name ** - ** (required) ** The name of the project to be created 
+* node **name** - **(required)** The name of the project to be created 
 
 ## Usage and examples
 

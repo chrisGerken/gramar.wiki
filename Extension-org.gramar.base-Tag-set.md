@@ -6,8 +6,8 @@ The set tag Sets the value of an attribute on a given node to the resolved conte
 If the given XPath expression resolves to multiple nodes, the tag acts against the first node in that collection.
 
 
-* node ** select ** - ** (required) ** An XPath expression resolving to a single node 
-* string ** name ** - ** (required) ** The name of the attribute to be set 
+* node **select** - **(required)** An XPath expression resolving to a single node 
+* string **name** - **(required)** The name of the attribute to be set 
 
 ## Usage and examples
 

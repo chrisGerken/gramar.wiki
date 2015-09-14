@@ -1,10 +1,10 @@
 
-## uppercaseFirst Function
+## uppercaseFirst() Function
 
-The uppercaseFirst function returns the given string value with the first character appropriately upper-cased
+The uppercaseFirst() function returns the given string value with the first character appropriately upper-cased
 
 
-* string ** term ** - ** (required) ** a string value 
+* string **term** - **(required)** a string value 
 
 ## Usage and examples
 
